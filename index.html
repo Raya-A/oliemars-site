@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oliemars Inc.</title>
+  <style>
+    @keyframes glowText {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.12); }
+    }
+
+    @keyframes gridScroll {
+      0% { background-position: 0 0; }
+      100% { background-position: 100px 100px; }
+    }
+
+    /* Responsive Overrides */
+    @media screen and (max-width: 768px) {
+      h1 {
+        font-size: 2rem !important;
+        line-height: 1.3 !important;
+      }
+
+      h2 {
+        font-size: 1.8rem !important;
+      }
+
+      h3 {
+        font-size: 1.1rem !important;
+      }
+
+      p {
+        font-size: 0.95rem !important;
+      }
+
+      a {
+        padding: 12px 28px !important;
+        font-size: 0.95rem !important;
+        display: block !important;
+        width: 100% !important;
+        max-width: 300px;
+        margin: 0 auto !important;
+      }
+
+      /* Adjust main padding/margins */
+      div[style*="padding: 160px 30px"] {
+        padding: 100px 20px 80px !important;
+      }
+
+      div[style*="padding: 100px 30px"] {
+        padding: 60px 20px !important;
+      }
+
+      div[style*="padding: 60px 40px"] {
+        padding: 40px 20px !important;
+      }
+
+      /* Reduce animated glow size */
+      div[style*="radial-gradient(circle, rgba(231,196,137"] {
+        width: 400px !important;
+        height: 400px !important;
+      }
+
+      /* Stack grid columns vertically */
+      .responsive-grid {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<div style="position: relative; background: #ffffff; padding: 160px 30px 120px; font-family: 'Segoe UI', sans-serif; text-align: center; overflow: hidden; max-width: 1400px; margin: auto;">
+
+  <div style="position: absolute; top: -220px; left: -10%; width: 130%; height: 700px; background: #1a2e4e; transform: skewY(-5deg); z-index: 0;"></div>
+
+  <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 900px; height: 900px; background: radial-gradient(circle, rgba(231,196,137,0.08), transparent); border-radius: 50%; z-index: 1; pointer-events: none;"></div>
+
+  <div style="position: absolute; inset: 0; background-image: radial-gradient(circle, rgba(255,255,255,0.015) 1px, transparent 1px); background-size: 50px 50px; animation: gridScroll 80s linear infinite; z-index: 0;"></div>
+
+  <div style="position: relative; z-index: 2; max-width: 1000px; margin: auto;">
+    <h1 style="font-size: 3.5rem; font-weight: 800; background: linear-gradient(to right, #e7c489, #ac8d53); -webkit-background-clip: text; color: transparent; margin-bottom: 25px; animation: glowText 5s ease-in-out infinite;">
+      Drafted to Perfection.<br>Printed with Precision.
+    </h1>
+
+    <p style="font-size: 1.2rem; color: #f0f0f0; max-width: 800px; margin: 0 auto 55px; line-height: 1.8;">
+      At <span style="color: #c69651; font-weight: 600;">Oliemars Inc.</span>, we specialize in architectural drafting and professional 3D printing built to match the highest engineering standards.
+    </p>
+
+    <a href="https://sites.google.com/view/oliemars-inc/request-a-quote" target="_blank"
+       style="padding: 15px 42px; font-size: 1rem; font-weight: 600; color: #ffffff; background: linear-gradient(to right, #e7c489, #ac8d53); border: none; border-radius: 10px; text-decoration: none; box-shadow: 0 0 25px rgba(198,150,81,0.35); transition: all 0.3s ease; display: inline-block;"
+       onmousedown="this.style.background='linear-gradient(to right, #ac8d53, #e7c489)';"
+       onmouseup="this.style.background='linear-gradient(to right, #e7c489, #ac8d53)';"
+       onmouseleave="this.style.background='linear-gradient(to right, #e7c489, #ac8d53)';">
+       Request a Free Quote
+    </a>
+
+    <div style="margin-top: 80px; width: 80%; height: 1px; background: linear-gradient(to right, transparent, #c69651, transparent); margin-left: auto; margin-right: auto;"></div>
+    <div style="margin-top: 20px; color: #c69651; font-size: 0.95rem; letter-spacing: 1px;">
+      PROFESSIONAL DRAFTING • 3D PRINTING • PRODUCT DEVELOPMENT
+    </div>
+  </div>
+</div>
